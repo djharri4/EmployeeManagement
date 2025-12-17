@@ -1,0 +1,20 @@
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-stacktrace: on_param
+    include-binding-errors: always
+
+spring:
+  application:
+    name: employee-management-service
+
+jwt:
+  secret: ${JWT_SECRET:your-256-bit-secret-key-change-this-in-production-minimum-32-characters}
+  expiration: 86400000 # 24 hours in milliseconds
+
+logging:
+  level:
+    com.employeemanagement: DEBUG
+    org.springframework.security: DEBUG
+
